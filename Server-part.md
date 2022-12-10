@@ -1,0 +1,25 @@
+To prevent cannot get and to be able to copy any routing page in a browser and get the specic content do as follow in your express server : 
+
+```javascript
+var express = require ("express")
+const app = express()
+var path = require("path")
+app.use(express.static(path.join(__dirname,"public")))
+
+require("dotenv").config()
+
+
++app.get('/*', function (request, res) {
+  res.sendFile(path.join(__dirname, 'public','index.html'));
+  
+});
+
+port = process.env.PORT 
+
+
+
+
+app.listen(port,()=>{
+console.log("server is running on " +port )
+})
+```
