@@ -19,9 +19,9 @@ As its name can describe it, it takes care of your component or pages to be rend
 
 
 ```html
-<router-routes link ="/" components ="Home">
-<router-routes link ="/about" components ="About" >
-<router-routes link ="/contact" components ="Contact" >
+<router-routes link ="/" components ="Home"  />
+<router-routes link ="/about" components ="About" />
+<router-routes link ="/contact" components ="Contact" />
 
 
 ```
