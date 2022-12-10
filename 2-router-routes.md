@@ -3,6 +3,12 @@
 It is used to as a route controller in other to determine which page to be rendered.
 It will detect the specific link which you click on.
 
+
+##### Important
+
+If you miss-Wrote it of omitted it the component won't be rendered.
+
+
 ### link 
  It's job is to identify the current path
 
