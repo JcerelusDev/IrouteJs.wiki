@@ -1,4 +1,4 @@
-To prevent cannot get and to be able to copy any routing page in a browser and get the specic content do as follow in your express server : 
+To prevent cannot get and to be able to copy any routing page in a browser and get the specific content do as follow in your express server : 
 
 ```javascript
 var express = require ("express")
