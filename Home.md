@@ -10,3 +10,14 @@ The first thing you need for the SPA to work is the div with the id of #root.
 
 ```
 
+The system has four keywords
+1 .- router-link
+
+2 .- router-routes
+
+3 .- link 
+
+4 .- components
+
+Learn more in next pages .
+
