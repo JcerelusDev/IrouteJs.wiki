@@ -1,6 +1,6 @@
 ### router-routes
 
-It is used to as a route controller in other to determine which page to be rendered.
+It is used  as a route controller in other to determine which page to be rendered.
 It will detect the specific link which you click on.
 
 
