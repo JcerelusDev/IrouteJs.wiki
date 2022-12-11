@@ -1,8 +1,8 @@
 ### router-link
 
-You have to use router-link in your navigation whether it's navbar or sidebar.
+You have to use router-link attribute in your navigation whether it's navbar or sidebar.
 
-### How does it work ?
+### How to use it ?
 
 ```html
 <nav>
