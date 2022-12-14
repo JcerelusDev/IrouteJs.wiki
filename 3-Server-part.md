@@ -23,3 +23,7 @@ app.listen(port,()=>{
 console.log("server is running on " +port )
 })
 ```
+
+### Here is the link to example folder :
+
+https://github.com/JcerelusDev/IrouteJs/tree/master/Example
