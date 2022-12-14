@@ -5,14 +5,16 @@ It can be used within any project,whether you are using vanilla js or any other 
 
 The first thing you need for the SPA to work is the div with the id of #root.
 
+It should be placed before 
+
+#### router-routes tag
+
 ``` html
  <div id="root"></div>
 
 ```
 
-It should be placed before 
 
-##### router-routes tag
 
 The system has four keywords
 
