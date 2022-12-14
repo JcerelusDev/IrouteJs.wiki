@@ -10,6 +10,10 @@ The first thing you need for the SPA to work is the div with the id of #root.
 
 ```
 
+It should be placed before 
+
+##### router-routes tag
+
 The system has four keywords
 
 1 .- router-link
