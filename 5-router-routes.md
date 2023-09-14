@@ -38,7 +38,7 @@ As we mentioned earlier there are two ways to use components in our router-route
 
 ```html
 <router-routes link="/" components="`<home-page/>`" />
-<router-routes link="/about" components="`<about-page/>` />
+<router-routes link="/about" components="`<about-page/>`" />
 <router-routes link="/contact" components="`<contact-page/>`" />
 
 ```
