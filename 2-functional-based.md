@@ -4,7 +4,7 @@ As its name can describe it , it is just a function that return html elements in
 #### Example if functional based component
 
 ```html
-function Contact(){
+const  Contact = () => {
 return  (
 `
 <center>
