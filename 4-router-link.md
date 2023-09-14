@@ -2,6 +2,8 @@
 
 You have to use router-link attribute in your navigation whether it's navbar or sidebar.
 
+
+
 ### How to use it ?
 
 ```html
