@@ -25,3 +25,7 @@ return  (
 )
 }
 ```
+
+Remember that is different from web components , that means you can't use it the same way.
+
+You should use it the same way you used to call function once needed, because it is just a normal function.
