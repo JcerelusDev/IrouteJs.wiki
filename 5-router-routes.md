@@ -28,17 +28,17 @@ As we mentioned earlier there are two ways to use components in our router-route
 
 
 ```html
-<router-routes link ="/" components ="`${Home()}`" />
-<router-routes link ="/about" components ="`${About()}`" />
-<router-routes link ="/contact" components ="`${Contact()}`" />
+<router-routes link="/" components="`${Home()}`" />
+<router-routes link="/about" components="`${About()}`" />
+<router-routes link="/contact" components="`${Contact()}`" />
 
 ```
 
 ##### Example with web component based :
 
 ```html
-<router-routes link ="/" components ="`<home-page/>`" />
-<router-routes link ="/about" components ="`<about-page/>` />
-<router-routes link ="/contact" components ="`<contact-page/>`" />
+<router-routes link="/" components="`<home-page/>`" />
+<router-routes link="/about" components="`<about-page/>` />
+<router-routes link="/contact" components="`<contact-page/>`" />
 
 ```
