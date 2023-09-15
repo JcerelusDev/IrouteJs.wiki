@@ -1,6 +1,6 @@
-Welcome to the IrouteJs wiki!
+Welcome to  IrouteJs wiki!
 
-Is a stand alone library created for SPA based website.
+IrouteJs is a stand alone library created for SPA based website.
 It can only be used with a project build with vanilla js.
 
 The first thing you need for the SPA to work is the div with the id of root.
