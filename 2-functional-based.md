@@ -1,7 +1,7 @@
 ### Functional based.
 As its name can describe it , it is just a function that return html elements inside of a return keyword and brackets.
 
-#### Example with functional based component
+#### Example of functional based component
 
 ```html
 const  Contact = () => {
