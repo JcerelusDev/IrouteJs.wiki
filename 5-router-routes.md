@@ -28,9 +28,9 @@ As we mentioned earlier there are two ways to use components in our router-route
 
 
 ```html
-<router-routes link="/" components="`${Home()}`" />
-<router-routes link="/about" components="`${About()}`" />
-<router-routes link="/contact" components="`${Contact()}`" />
+<router-routes link="/" components="Home()" />
+<router-routes link="/about" components="About()" />
+<router-routes link="/contact" components="Contact()" />
 
 ```
 
