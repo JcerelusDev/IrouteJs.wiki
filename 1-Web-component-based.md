@@ -1,5 +1,5 @@
 ### Web component based 
-Web Component is a native way used by javascript to allow developers build their own custom element.
+Web Component is a native way used by javascript to allow developers building their own custom element.
 
 With web component we have the ability to divide our code into multiple blocks to organize our Ui.
 
