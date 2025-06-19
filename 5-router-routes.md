@@ -6,7 +6,7 @@ It will detect the specific link which you click on.
 
 ##### Important
 
-If you miss-Wrote it or omitted it the component won't be rendered.
+If you miss-wrote it or omitted it the component won't be rendered.
 
 
 ### link 
