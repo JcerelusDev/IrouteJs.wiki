@@ -9,9 +9,8 @@ app.use(express.static(path.join(__dirname,"public")))
 require("dotenv").config()
 
 
-app.get('/*', function (request, res) {
-  res.sendFile(path.join(__dirname, 'public','index.html'));
-  
+app.get(/.*/, (req, res) => {//Regex pattern
+  res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
 port = process.env.PORT 
